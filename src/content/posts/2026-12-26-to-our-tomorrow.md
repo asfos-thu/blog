@@ -7,7 +7,9 @@ description: "去爱吧，去自由吧，去勇敢地追求一切吧。"
 draft: false
 ---
 
-## ——2027 年新年献词
+<h1 style="text-align: center; margin-bottom: 0.5em;">致我们的明天</h1>
+
+<h2 style="text-align: left; margin-top: 0;">——2027 年新年献词</h2>
 
 2026 年 11 月 20 日晚，<u>清华园</u>。
 
