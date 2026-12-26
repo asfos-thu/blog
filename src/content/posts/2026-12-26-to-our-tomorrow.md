@@ -1,6 +1,7 @@
 ---
 title: "致我们的明天"
 author: "A"
+image: "/blog/uploads/2027.jpg"
 published: "2026-12-26T16:14:39+08:00"
 description: "去爱吧，去自由吧，去勇敢地追求一切吧。"
 draft: false
